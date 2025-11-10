@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.andremelos.calculo_imc"
+    namespace = "com.example.calculo_imc"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -20,7 +20,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.andremelos.calculo_imc"
+        applicationId = "com.example.calculo_imc"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
